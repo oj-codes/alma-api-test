@@ -144,7 +144,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 9: First Full Test Run and Refinement
+### Prompt 9: First Full Test Run and Refinement ✅
 
 > This is a manual step. Run the full pipeline:
 > ```bash
@@ -161,7 +161,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 10: Full Run + Final Report
+### Prompt 10: Full Run + Final Report ✅
 
 > Run all models against all scenarios, score everything, and generate the final comparative report:
 > ```bash

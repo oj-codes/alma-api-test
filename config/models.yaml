@@ -1,0 +1,128 @@
+# Model definitions and pricing
+# Pricing is per 1M tokens (input / output) in USD
+# Last verified: April 2025 — check provider pricing pages before test runs
+
+models:
+  # --- Anthropic ---
+  claude-opus-4:
+    provider: anthropic
+    model_id: claude-opus-4-20250514
+    display_name: Claude Opus 4
+    pricing:
+      input_per_1m: 15.00
+      output_per_1m: 75.00
+
+  claude-sonnet-4:
+    provider: anthropic
+    model_id: claude-sonnet-4-20250514
+    display_name: Claude Sonnet 4
+    pricing:
+      input_per_1m: 3.00
+      output_per_1m: 15.00
+
+  claude-haiku-35:
+    provider: anthropic
+    model_id: claude-haiku-4-5-20251001
+    display_name: Claude Haiku 3.5
+    pricing:
+      input_per_1m: 0.80
+      output_per_1m: 4.00
+
+  # --- OpenAI ---
+  gpt-4o:
+    provider: openai
+    model_id: gpt-4o
+    display_name: GPT-4o
+    pricing:
+      input_per_1m: 2.50
+      output_per_1m: 10.00
+
+  gpt-4o-mini:
+    provider: openai
+    model_id: gpt-4o-mini
+    display_name: GPT-4o Mini
+    pricing:
+      input_per_1m: 0.15
+      output_per_1m: 0.60
+
+  gpt-41:
+    provider: openai
+    model_id: gpt-4.1
+    display_name: GPT-4.1
+    pricing:
+      input_per_1m: 2.00
+      output_per_1m: 8.00
+
+  gpt-41-mini:
+    provider: openai
+    model_id: gpt-4.1-mini
+    display_name: GPT-4.1 Mini
+    pricing:
+      input_per_1m: 0.40
+      output_per_1m: 1.60
+
+  gpt-41-nano:
+    provider: openai
+    model_id: gpt-4.1-nano
+    display_name: GPT-4.1 Nano
+    pricing:
+      input_per_1m: 0.10
+      output_per_1m: 0.40
+
+  # --- Google ---
+  gemini-25-pro:
+    provider: google
+    model_id: gemini-2.5-pro
+    display_name: Gemini 2.5 Pro
+    pricing:
+      input_per_1m: 1.25
+      output_per_1m: 10.00
+
+  gemini-25-flash:
+    provider: google
+    model_id: gemini-2.5-flash
+    display_name: Gemini 2.5 Flash
+    pricing:
+      input_per_1m: 0.15
+      output_per_1m: 0.60
+
+  # --- Together AI (open-source models) ---
+  llama-33-70b:
+    provider: together
+    model_id: meta-llama/Llama-3.3-70B-Instruct-Turbo
+    display_name: Llama 3.3 70B
+    pricing:
+      input_per_1m: 0.88
+      output_per_1m: 0.88
+
+  llama-31-8b:
+    provider: together
+    model_id: meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo
+    display_name: Llama 3.1 8B
+    pricing:
+      input_per_1m: 0.10
+      output_per_1m: 0.10
+
+  mistral-large:
+    provider: together
+    model_id: mistralai/Mistral-Large-2501
+    display_name: Mistral Large
+    pricing:
+      input_per_1m: 2.00
+      output_per_1m: 6.00
+
+  mistral-small:
+    provider: together
+    model_id: mistralai/Mistral-Small-24B-Instruct-2501
+    display_name: Mistral Small
+    pricing:
+      input_per_1m: 0.10
+      output_per_1m: 0.30
+
+  qwen-25-72b:
+    provider: together
+    model_id: Qwen/Qwen2.5-72B-Instruct-Turbo
+    display_name: Qwen 2.5 72B
+    pricing:
+      input_per_1m: 0.90
+      output_per_1m: 0.90

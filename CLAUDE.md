@@ -21,10 +21,10 @@ This is a Python test harness for comparing real-world API costs and response qu
 ## Development Commands
 
 ```bash
-pip install -e ".[dev]"       # Install with dev dependencies
-python -m pytest tests/       # Run tests
-python -m src.runner --help   # See runner options
-python -m src.report --help   # See report options
+uv sync --extra dev            # Install with dev dependencies
+uv run pytest tests/           # Run tests
+uv run python -m src.runner --help   # See runner options
+uv run python -m src.report --help   # See report options
 ```
 
 ---
@@ -35,7 +35,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 1: Project Scaffold
+### Prompt 1: Project Scaffold ✅
 
 > Set up the project scaffold for alma-api-test. Create:
 > - `pyproject.toml` with project metadata, Python 3.11+ requirement, and dependencies: `anthropic`, `openai`, `google-genai`, `together`, `pyyaml`, `python-dotenv`, `rich`. Dev dependencies: `pytest`, `pytest-asyncio`.

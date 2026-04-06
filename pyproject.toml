@@ -1,0 +1,24 @@
+[project]
+name = "alma-api-test"
+version = "0.1.0"
+description = "API cost and quality testing harness for the ALMA conversational AI companion"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic",
+    "openai",
+    "google-genai",
+    "together",
+    "pyyaml",
+    "python-dotenv",
+    "rich",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

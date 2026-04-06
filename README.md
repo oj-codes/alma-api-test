@@ -71,17 +71,17 @@ alma-api-test/
 # 1. Clone and install
 git clone <repo-url>
 cd alma-api-test
-pip install -e ".[dev]"
+uv sync --extra dev
 
 # 2. Set up API keys
 cp .env.example .env
 # Edit .env with your keys
 
 # 3. Run a test
-python -m src.runner --scenario casual_chat --models claude-sonnet-4 gpt-4o
+uv run python -m src.runner --scenario casual_chat --models claude-sonnet-4 gpt-4o
 
 # 4. Generate report
-python -m src.report --run-dir results/latest
+uv run python -m src.report --run-dir results/latest
 ```
 
 ## Configuration

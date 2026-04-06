@@ -19,6 +19,11 @@ dev = [
     "pytest-asyncio",
 ]
 
+[tool.pytest.ini_options]
+markers = [
+    "integration: tests that hit real APIs (require API keys and cost money)",
+]
+
 [build-system]
 requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"

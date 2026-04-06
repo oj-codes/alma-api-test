@@ -48,7 +48,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 2: Base Client and Anthropic Client
+### Prompt 2: Base Client and Anthropic Client ✅
 
 > Create the API client abstraction layer:
 > - `src/clients/base.py`: Abstract base class `BaseClient` with methods: `chat(messages, system_prompt, temperature, max_tokens) -> ModelResponse`. The `ModelResponse` dataclass should contain: `content` (str), `input_tokens` (int), `output_tokens` (int), `model` (str), `latency_ms` (float), `raw_response` (dict).

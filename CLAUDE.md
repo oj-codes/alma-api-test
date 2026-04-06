@@ -21,10 +21,11 @@ This is a Python test harness for comparing real-world API costs and response qu
 ## Development Commands
 
 ```bash
-uv sync --extra dev            # Install with dev dependencies
-uv run pytest tests/           # Run tests
-uv run python -m src.runner --help   # See runner options
-uv run python -m src.report --help   # See report options
+uv sync --extra dev                        # Install with dev dependencies
+uv run pytest tests/                       # Run tests
+uv run python -m src --help                # See runner options
+uv run python -m src.judge_cli --help      # See judge options
+uv run python -m src.report --help         # See report options
 ```
 
 ---
@@ -126,7 +127,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 8: Report Generator
+### Prompt 8: Report Generator ✅
 
 > Build the markdown report generator:
 > - `src/report.py`: Reads all result JSON files from a run directory and generates a comprehensive markdown report containing:

@@ -2,10 +2,10 @@ import json
 import pytest
 from pathlib import Path
 
+from src.cost import calculate_cost
 from src.runner import (
     TurnResult,
     RunResult,
-    calculate_cost,
     load_models_config,
     load_defaults,
     load_system_prompt,

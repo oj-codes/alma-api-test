@@ -6,6 +6,7 @@ from pathlib import Path
 import yaml
 
 from .clients import get_client
+from .cost import calculate_cost
 from .scenarios import get_user_messages, load_scenario
 
 CONFIG_DIR = Path(__file__).parent.parent / "config"
@@ -55,11 +56,6 @@ def load_system_prompt(path: str | None = None) -> str:
         p = CONFIG_DIR / "system_prompts" / "alma_default.txt"
     return p.read_text().strip()
 
-
-def calculate_cost(input_tokens: int, output_tokens: int, pricing: dict) -> float:
-    input_cost = (input_tokens / 1_000_000) * pricing["input_per_1m"]
-    output_cost = (output_tokens / 1_000_000) * pricing["output_per_1m"]
-    return input_cost + output_cost
 
 
 def run_test(

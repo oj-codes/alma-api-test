@@ -98,7 +98,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 6: Cost Calculator
+### Prompt 6: Cost Calculator ✅
 
 > Build the cost calculation and projection module:
 > - `src/cost.py`: Functions to:

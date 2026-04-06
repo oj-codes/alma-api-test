@@ -57,6 +57,7 @@ alma-api-test/
 │   ├── runner.py             # Test execution engine
 │   ├── cost.py               # Cost calculator
 │   ├── judge.py              # LLM-as-judge quality scorer
+│   ├── judge_cli.py          # Judge CLI entry point
 │   └── report.py             # Markdown report generator
 ├── results/                  # Test run outputs (JSON + markdown)
 ├── tests/                    # Unit tests

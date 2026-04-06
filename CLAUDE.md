@@ -110,7 +110,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 7: LLM-as-Judge Quality Scorer
+### Prompt 7: LLM-as-Judge Quality Scorer ✅
 
 > Build the quality scoring module:
 > - `src/judge.py`: Uses a model (default: Claude Sonnet 4) to rate conversation quality on these dimensions, each scored 1-10:
@@ -122,7 +122,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 > - The judge should evaluate each assistant turn independently and also give an overall conversation score.
 > - Include a `human_rating` field (nullable) in the result schema so human scores can be added later.
 > - Save judge results alongside the test results JSON.
-> - Add a CLI entry point: `python -m src.judge --run-dir results/<timestamp>` that scores all results in a run directory.
+> - Add a CLI entry point: `python -m src.judge_cli --run-dir results/<timestamp>` that scores all results in a run directory.
 
 ---
 
@@ -151,7 +151,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 > python -m src.runner --scenario casual_chat --models claude-sonnet-4 gpt-4o gemini-2.5-flash llama-3.3-70b
 >
 > # Score the results
-> python -m src.judge --run-dir results/latest
+> python -m src.judge_cli --run-dir results/latest
 >
 > # Generate report
 > python -m src.report --run-dir results/latest
@@ -165,7 +165,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 > Run all models against all scenarios, score everything, and generate the final comparative report:
 > ```bash
 > python -m src.runner --scenario all --models all
-> python -m src.judge --run-dir results/latest
+> python -m src.judge_cli --run-dir results/latest
 > python -m src.report --run-dir results/latest --output results/latest/final_report.md
 > ```
 > The final report should be the deliverable you share with your co-founder.

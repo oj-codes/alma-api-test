@@ -28,10 +28,8 @@ Choosing the right model for a conversational AI companion involves tradeoffs be
 | **Google** | Gemini 2.5 Pro | $1.25 / $10.00 |
 | | Gemini 2.5 Flash | $0.15 / $0.60 |
 | **Together AI** | Llama 3.3 70B | $0.88 / $0.88 |
-| | Llama 3.1 8B | $0.10 / $0.10 |
-| | Mistral Large | $2.00 / $6.00 |
-| | Mistral Small | $0.10 / $0.30 |
-| | Qwen 2.5 72B | $0.90 / $0.90 |
+| | Llama 3 8B | $0.10 / $0.10 |
+| | Qwen 2.5 7B | $0.30 / $0.30 |
 
 > **Note:** Pricing shown is approximate as of April 2025, sourced from each provider's public pricing page ([Anthropic](https://anthropic.com/pricing), [OpenAI](https://openai.com/api/pricing), [Google](https://ai.google.dev/pricing), [Together AI](https://together.ai/pricing)). Pricing changes frequently — verify against provider pages and update `config/models.yaml` before each test run.
 
@@ -50,7 +48,7 @@ alma-api-test/
 │   ├── clients/              # API client wrappers per provider
 │   │   ├── base.py
 │   │   ├── anthropic.py
-│   │   ├── openai.py
+│   │   ├── openai_client.py
 │   │   ├── google.py
 │   │   └── together.py
 │   ├── runner.py             # Test execution engine

@@ -57,7 +57,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 3: OpenAI, Google, and Together Clients
+### Prompt 3: OpenAI, Google, and Together Clients ✅
 
 > Implement the remaining API clients:
 > - `src/clients/openai.py`: `OpenAIClient(BaseClient)` using the `openai` SDK. Handle the chat completions API and extract token usage.

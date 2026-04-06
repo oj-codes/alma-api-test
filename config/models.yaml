@@ -95,34 +95,26 @@ models:
       input_per_1m: 0.88
       output_per_1m: 0.88
 
-  llama-31-8b:
+  llama-3-8b:
     provider: together
-    model_id: meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo
-    display_name: Llama 3.1 8B
+    model_id: meta-llama/Meta-Llama-3-8B-Instruct-Lite
+    display_name: Llama 3 8B
     pricing:
       input_per_1m: 0.10
       output_per_1m: 0.10
 
-  mistral-large:
+  qwen-25-7b:
     provider: together
-    model_id: mistralai/Mistral-Large-2501
-    display_name: Mistral Large
+    model_id: Qwen/Qwen2.5-7B-Instruct-Turbo
+    display_name: Qwen 2.5 7B
     pricing:
-      input_per_1m: 2.00
-      output_per_1m: 6.00
-
-  mistral-small:
-    provider: together
-    model_id: mistralai/Mistral-Small-24B-Instruct-2501
-    display_name: Mistral Small
-    pricing:
-      input_per_1m: 0.10
+      input_per_1m: 0.30
       output_per_1m: 0.30
 
-  qwen-25-72b:
-    provider: together
-    model_id: Qwen/Qwen2.5-72B-Instruct-Turbo
-    display_name: Qwen 2.5 72B
-    pricing:
-      input_per_1m: 0.90
-      output_per_1m: 0.90
+  # NOTE: The following models were removed because Together AI moved them
+  # off serverless (requires dedicated endpoint with hourly cost):
+  #   - mistralai/Mistral-Large-2501
+  #   - mistralai/Mistral-Small-24B-Instruct-2501
+  #   - Qwen/Qwen2.5-72B-Instruct-Turbo
+  #   - meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo
+  # These can be re-added if you set up dedicated endpoints.

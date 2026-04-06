@@ -1,0 +1,15 @@
+name: daily_checkin
+description: "Structured daily check-in — feelings, goals, and blockers"
+turns:
+  - role: user
+    content: "Morning ALMA, ready for our check-in."
+  - role: user
+    content: "Feeling okay, maybe like a 6 out of 10. Slept weird and woke up with a sore neck so that's annoying."
+  - role: user
+    content: "For today I really need to finish that proposal for work. It's due tomorrow and I've been putting it off all week."
+  - role: user
+    content: "Honestly the biggest blocker is myself. I keep opening the doc, reading it, then getting distracted. I think I'm nervous it won't be good enough."
+  - role: user
+    content: "Yeah that helps actually. If I just commit to writing the first section before lunch and don't worry about it being perfect, that feels way more doable."
+  - role: user
+    content: "Alright, deal. I'll check back in tonight and let you know how it went. Wish me luck!"

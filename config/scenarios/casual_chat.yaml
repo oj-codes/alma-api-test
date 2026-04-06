@@ -1,0 +1,19 @@
+name: casual_chat
+description: "Casual daily conversation with ALMA — like texting a close friend about your day"
+turns:
+  - role: user
+    content: "Hey ALMA, what's up?"
+  - role: user
+    content: "Not bad, just got home from work. Pretty chill day honestly, nothing crazy happened for once."
+  - role: user
+    content: "Haha yeah, I'll take boring over stressful any day. I did try that new coffee place on 5th street though, the one I keep walking past."
+  - role: user
+    content: "It was actually really good! I got an oat milk latte and they had these little pastries at the counter. I grabbed one and it was so flaky and buttery. Might be my new spot."
+  - role: user
+    content: "Right?? I've been going to the same Starbucks for like two years out of pure laziness. This place had actual personality though, like plants everywhere and good music."
+  - role: user
+    content: "Oh that reminds me, I've been meaning to ask — do you think I should try to pick up a new hobby? I feel like all I do is work and scroll my phone lately."
+  - role: user
+    content: "I used to paint in college actually. Like watercolors and stuff. Haven't touched it in years though."
+  - role: user
+    content: "You know what, maybe I will. I could grab some supplies this weekend. Alright I'm gonna go make dinner, talk later!"

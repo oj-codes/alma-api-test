@@ -1,0 +1,19 @@
+name: emotional_support
+description: "User going through a tough time and needing empathetic, caring support from ALMA"
+turns:
+  - role: user
+    content: "Hey... I'm having a really rough day."
+  - role: user
+    content: "I found out my best friend is moving across the country next month. She just told me today like it was no big deal."
+  - role: user
+    content: "I don't know, I guess I'm hurt that she didn't tell me sooner? Like we've been friends for 12 years and she's known about this for weeks apparently."
+  - role: user
+    content: "Yeah but it still stings. And honestly I'm scared too. She's like the one person I actually talk to about real stuff. Everyone else is just surface level."
+  - role: user
+    content: "I know we can still talk on the phone and stuff but it's not the same. No more random Tuesday dinners or her showing up at my door with wine when I'm sad."
+  - role: user
+    content: "I think part of why I'm so upset is that it made me realize how small my world has gotten. Like when did I stop making new friends?"
+  - role: user
+    content: "That's actually a good point. I guess I've been isolating without realizing it. Especially after the breakup last year."
+  - role: user
+    content: "Thanks for listening. I don't really have anyone else to say all this to right now, which I guess proves my point. But it helped to get it out."

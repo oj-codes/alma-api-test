@@ -68,7 +68,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 4: Test Scenarios
+### Prompt 4: Test Scenarios ✅
 
 > Create the ALMA conversation test scenarios:
 > - `config/scenarios/casual_chat.yaml`: 8-turn casual daily check-in conversation. User messages should feel natural — like someone talking to a companion app about their day.

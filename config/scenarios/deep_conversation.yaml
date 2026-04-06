@@ -1,0 +1,23 @@
+name: deep_conversation
+description: "Deeper conversation about life direction and personal values — tests sustained meaningful engagement"
+turns:
+  - role: user
+    content: "ALMA, can I talk to you about something I've been thinking about a lot lately?"
+  - role: user
+    content: "I've been at my job for four years now and I'm good at it, the pay is fine, but I just feel... empty? Like I'm going through the motions."
+  - role: user
+    content: "I think the problem is I took this job because it was safe. My parents were so relieved when I got it. But I always wanted to do something more creative."
+  - role: user
+    content: "When I was younger I wanted to be a writer. Like actual books, fiction. I used to write all the time in high school and college. Haven't written anything in years though."
+  - role: user
+    content: "Fear mostly. What if I try and I'm not good enough? At least right now I can tell myself I could have been a writer. If I try and fail that story goes away."
+  - role: user
+    content: "That's a really good way to think about it. I never considered that not trying is also a choice with consequences."
+  - role: user
+    content: "I don't think I'm ready to quit my job or anything dramatic. But maybe I could start writing again on the side? Like even just 30 minutes a day?"
+  - role: user
+    content: "My partner is actually really supportive. They've told me before they wish I'd write again. I think I was projecting my own fear onto everyone else."
+  - role: user
+    content: "What if I commit to writing for 30 days? Just short stuff, no pressure. And I check in with you about how it's going?"
+  - role: user
+    content: "I feel lighter just having said all this out loud. It's been sitting in the back of my head for months. Thanks for helping me actually think it through instead of just ruminating."

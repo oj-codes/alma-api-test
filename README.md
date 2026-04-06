@@ -42,7 +42,10 @@ alma-api-test/
 │   ├── scenarios/            # Conversation test scripts
 │   │   ├── casual_chat.yaml
 │   │   ├── emotional_support.yaml
-│   │   └── daily_checkin.yaml
+│   │   ├── daily_checkin.yaml
+│   │   └── deep_conversation.yaml
+│   ├── system_prompts/       # System prompt variations
+│   │   └── alma_default.txt
 │   └── defaults.yaml         # Default test parameters
 ├── src/
 │   ├── clients/              # API client wrappers per provider

@@ -80,7 +80,7 @@ Each prompt below is a self-contained unit of work. After each, review the outpu
 
 ---
 
-### Prompt 5: Test Runner
+### Prompt 5: Test Runner ✅
 
 > Build the test runner that executes scenarios against models:
 > - `src/runner.py`: Main runner module with a `run_test(model_config, scenario, system_prompt, params) -> TestResult` function. It should:

@@ -26,4 +26,5 @@ Thumbs.db
 # Results data (keep directory via .gitkeep)
 results/**/*.json
 results/**/*.md
+results/latest
 !results/.gitkeep
